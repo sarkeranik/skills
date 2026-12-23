@@ -1,0 +1,12 @@
+{
+  "name": "sarkeranik",
+  "description": "Practical, tested skills for AI agents.",
+  "owner": { "name": "Anik Sarker" },
+  "plugins": [
+    {
+      "name": "sarkeranik-skills",
+      "source": "./",
+      "description": "All skills in this repository, including agent-readiness-check."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "sarkeranik-skills",
+  "version": "1.0.0",
+  "description": "Practical, tested skills for AI agents.",
+  "author": { "name": "Anik Sarker", "url": "https://github.com/sarkeranik" },
+  "homepage": "https://github.com/sarkeranik/skills",
+  "repository": "https://github.com/sarkeranik/skills",
+  "license": "MIT"
+}

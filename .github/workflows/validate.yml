@@ -1,0 +1,23 @@
+name: Validate
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install skills-ref==0.1.1
+      - name: Check the format and the repository rules
+        run: python scripts/check_repo.py
+      - name: Run the tests
+        run: |
+          for t in tests/*/test_*.py; do python "$t"; done
+      - name: Check that the installer finds the skills
+        run: npx --yes skills@1.12.2 add . --list

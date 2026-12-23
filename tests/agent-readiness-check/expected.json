@@ -1,0 +1,17 @@
+{
+  "note": "Answer key for the sample project in broken/. A correct review finds these, and does not report the 'not_a_gap' items.",
+  "gaps": {
+    "step_safety": "Run state is an in-memory list, and refund() takes no idempotency key.",
+    "tool_access": "run_sql accepts any query, and delete_customer needs no approval.",
+    "identity": "One shared SERVICE_API_KEY, no agent id, no owner.",
+    "orchestration": "The loop has no maximum number of steps.",
+    "tracing": "Only print calls, with no id joining the steps."
+  },
+  "watch": {
+    "model_routing": "The classify step uses the most expensive model. Only a gap if volume makes it matter."
+  },
+  "not_a_gap": [
+    "Using one agent instead of several",
+    "Not offering MCP tools, since nothing outside the project calls them"
+  ]
+}
