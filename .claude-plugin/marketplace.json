@@ -6,7 +6,7 @@
     {
       "name": "sarkeranik-skills",
       "source": "./",
-      "description": "All skills in this repository, including agent-readiness-check."
+      "description": "All skills in this repository, including agent-readiness-check and open-source-swap-check."
     }
   ]
 }

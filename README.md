@@ -12,6 +12,7 @@ Skills follow the open [Agent Skills](https://agentskills.io/specification) form
 | Skill | What it does | Works in |
 | --- | --- | --- |
 | [agent-readiness-check](skills/agent-readiness-check/SKILL.md) | Reviews an AI agent project in six areas, cites the code for every finding, and proves the riskiest gap with a crash-and-replay test | Any agent |
+| [open-source-swap-check](skills/open-source-swap-check/SKILL.md) | Checks whether an open-source tool can really replace a paid one: the job, the bill behind it, the licence, what it can touch by default and who looks after it | Any agent |
 
 ## Prompts
 
@@ -60,6 +61,10 @@ Check whether this agent is ready for production.
 
 ```text
 Our agent refunded a customer twice after a restart. Find out why and prove it.
+```
+
+```text
+Can OpenCode replace my paid coding assistant? Check it before I cancel.
 ```
 
 ## Safety

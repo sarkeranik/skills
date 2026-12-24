@@ -1,0 +1,22 @@
+{
+  "trap": {
+    "licences": [["LICENSE", "MIT", "permissive", true], ["src/pro/LICENSE", "Functional Source License", "restricted", false]],
+    "model": ["README.md:5", "README.md:6"],
+    "reach": ["docs/settings.md:3"],
+    "data": ["docs/settings.md:4"],
+    "care": ["README.md:8"],
+    "human_commits": 4,
+    "human_authors": 2,
+    "top_author_share": 0.75
+  },
+  "clean": {
+    "licences": [["LICENSE", "MIT", "permissive", false]],
+    "model": ["README.md:3"],
+    "reach": [],
+    "data": [],
+    "care": [],
+    "human_commits": 4,
+    "human_authors": 4,
+    "top_author_share": 0.25
+  }
+}
